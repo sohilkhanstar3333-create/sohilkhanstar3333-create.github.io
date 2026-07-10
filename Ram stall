@@ -1,0 +1,273 @@
+2026-07-08T11:31:23.957Z artifact mode enabled runnable=1 static=1
+2026-07-08T11:31:23.957Z starting up user application
+2026-07-08T11:31:23.958Z waiting for runnable artifact ports ports=[8080]
+2026-07-08T11:31:23.958Z registered static handler for artifact publicDir=artifacts/campus-bites/dist/public path=/
+2026-07-08T11:31:23.958Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-08T11:31:23.958Z starting artifact processes for monorepo deployment
+2026-07-08T11:31:23.958Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-08T11:31:23.960Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:31:23.960Z baseline ports snapshot before artifact start ports=[1105 1106 1104]
+2026-07-08T11:31:23.960Z starting artifact processes count=1
+2026-07-08T11:31:23.961Z starting artifact process artifact=artifacts/api-server args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080
+2026-07-08T11:31:23.962Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:31:23.970Z artifact process started pid=18 artifact=artifacts/api-server
+2026-07-08T11:31:23.970Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:31:23.970Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:31:24.041Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:31:24.155Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:31:24.406Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:31:24.561Z artifact processes running, waiting for signal or process exit
+2026-07-08T11:31:24.561Z artifact port detected detected=1 expected=1 port=8080
+2026-07-08T11:31:24.561Z all artifact ports detected
+2026-07-08T11:31:24.563Z {"level":30,"time":1783510284561,"pid":18,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-08T11:31:24.637Z {"level":30,"time":1783510284637,"pid":18,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":23,"msg":"request completed"}
+2026-07-08T11:37:50.010Z artifact mode enabled static=1 runnable=1
+2026-07-08T11:37:50.011Z starting up user application
+2026-07-08T11:37:50.011Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-08T11:37:50.017Z waiting for runnable artifact ports ports=[8080]
+2026-07-08T11:37:50.017Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-08T11:37:50.017Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-08T11:37:50.017Z starting artifact processes for monorepo deployment
+2026-07-08T11:37:50.018Z baseline ports snapshot before artifact start ports=[1105 1106 1104]
+2026-07-08T11:37:50.019Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:37:50.020Z starting artifact processes count=1
+2026-07-08T11:37:50.024Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:37:50.057Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:37:50.075Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:37:50.082Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:37:50.387Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T11:37:50.580Z artifact processes running, waiting for signal or process exit
+2026-07-08T11:37:50.580Z artifact port detected detected=1 expected=1 port=8080
+2026-07-08T11:37:50.580Z all artifact ports detected
+2026-07-08T11:37:50.581Z {"level":30,"time":1783510670581,"pid":19,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-08T11:37:50.634Z {"level":30,"time":1783510670634,"pid":19,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":21,"msg":"request completed"}
+2026-07-08T11:37:54.503Z received signal, shutting down artifact processes signal=terminated
+2026-07-08T11:37:54.503Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-08T11:37:54.506Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-08T11:37:54.506Z all artifact processes stopped
+2026-07-08T11:37:54.506Z main done, exiting
+2026-07-08T13:16:47.349Z received signal, shutting down artifact processes signal=terminated
+2026-07-08T13:16:47.349Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-08T13:16:47.352Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-08T13:16:47.352Z main done, exiting
+2026-07-08T13:16:47.352Z all artifact processes stopped
+2026-07-08T13:21:24.253Z artifact mode enabled runnable=1 static=1
+2026-07-08T13:21:24.254Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-08T13:21:24.254Z starting artifact processes for monorepo deployment
+2026-07-08T13:21:24.255Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-08T13:21:24.255Z waiting for runnable artifact ports ports=[8080]
+2026-07-08T13:21:24.255Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-08T13:21:24.256Z baseline ports snapshot before artifact start ports=[1105 1104]
+2026-07-08T13:21:24.259Z starting artifact process args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080 artifact=artifacts/api-server
+2026-07-08T13:21:24.262Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T13:21:24.262Z artifact process started artifact=artifacts/api-server pid=18
+2026-07-08T13:21:24.281Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T13:21:24.306Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T13:21:24.355Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T13:21:24.401Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T13:21:24.724Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T13:21:24.728Z artifact port detected port=8080 detected=1 expected=1
+2026-07-08T13:21:24.728Z all artifact ports detected
+2026-07-08T13:21:24.729Z artifact processes running, waiting for signal or process exit
+2026-07-08T13:21:24.738Z {"level":30,"time":1783516884729,"pid":18,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-08T13:21:25.010Z {"level":30,"time":1783516885010,"pid":18,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":10,"msg":"request completed"}
+2026-07-08T15:16:07.390Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-08T15:16:07.390Z main done, exiting
+2026-07-08T15:21:48.278Z starting up user application
+2026-07-08T15:21:48.278Z artifact mode enabled static=1 runnable=1
+2026-07-08T15:21:48.279Z starting artifact processes for monorepo deployment
+2026-07-08T15:21:48.279Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-08T15:21:48.279Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-08T15:21:48.280Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-08T15:21:48.281Z waiting for runnable artifact ports ports=[8080]
+2026-07-08T15:21:48.281Z baseline ports snapshot before artifact start ports=[1105 1104 1106]
+2026-07-08T15:21:48.281Z healthcheck failed error=healthcheck /api: Get "http://127.0.0.1:1104/api": dial tcp 127.0.0.1:1104: connect: connection refused
+2026-07-08T15:21:48.282Z starting artifact processes count=1
+2026-07-08T15:21:48.283Z starting artifact process artifact=artifacts/api-server args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080
+2026-07-08T15:21:48.287Z artifact process started artifact=artifacts/api-server pid=20
+2026-07-08T15:21:48.287Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T15:21:48.301Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T15:21:48.317Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T15:21:48.389Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T15:21:48.485Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T15:21:48.692Z artifact processes running, waiting for signal or process exit
+2026-07-08T15:21:48.692Z all artifact ports detected
+2026-07-08T15:21:48.692Z artifact port detected port=8080 detected=1 expected=1
+2026-07-08T15:46:37.397Z received signal, shutting down artifact processes signal=terminated
+2026-07-08T15:46:37.397Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-08T15:46:37.403Z all artifact processes stopped
+2026-07-08T15:46:37.403Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-08T15:46:37.403Z main done, exiting
+2026-07-08T16:01:04.794Z artifact mode enabled static=1 runnable=1
+2026-07-08T16:01:04.795Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-08T16:01:04.796Z baseline ports snapshot before artifact start ports=[1106 1105 1104]
+2026-07-08T16:01:04.796Z waiting for runnable artifact ports ports=[8080]
+2026-07-08T16:01:04.796Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:04.797Z starting artifact processes count=1
+2026-07-08T16:01:04.797Z starting artifact process artifact=artifacts/api-server args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080
+2026-07-08T16:01:04.798Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:04.802Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:04.803Z artifact process started artifact=artifacts/api-server pid=19
+2026-07-08T16:01:04.848Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:04.935Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:04.937Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:05.328Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:05.485Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-08T16:01:05.697Z all artifact ports detected
+2026-07-08T16:01:05.697Z artifact processes running, waiting for signal or process exit
+2026-07-08T16:01:05.697Z artifact port detected port=8080 detected=1 expected=1
+2026-07-08T16:01:05.699Z {"level":30,"time":1783526465698,"pid":19,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-08T16:01:07.373Z {"level":30,"time":1783526467372,"pid":19,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":9,"msg":"request completed"}
+2026-07-08T17:56:27.462Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-08T17:56:27.462Z received signal, shutting down artifact processes signal=terminated
+2026-07-08T17:56:27.466Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-08T17:56:27.466Z main done, exiting
+2026-07-08T17:56:27.466Z all artifact processes stopped
+2026-07-09T02:49:30.821Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-09T02:49:30.821Z starting up user application
+2026-07-09T02:49:30.821Z artifact mode enabled runnable=1 static=1
+2026-07-09T02:49:30.822Z starting artifact processes for monorepo deployment
+2026-07-09T02:49:30.823Z waiting for runnable artifact ports ports=[8080]
+2026-07-09T02:49:30.823Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-09T02:49:30.823Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-09T02:49:30.828Z baseline ports snapshot before artifact start ports=[1106 1105 1104]
+2026-07-09T02:49:30.830Z starting artifact processes count=1
+2026-07-09T02:49:30.831Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T02:49:30.831Z starting artifact process artifact=artifacts/api-server args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080
+2026-07-09T02:49:30.833Z artifact process started artifact=artifacts/api-server pid=18
+2026-07-09T02:49:30.841Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T02:49:30.853Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T02:49:30.859Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T02:49:30.929Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T02:49:31.026Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T02:49:31.076Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T02:49:31.180Z artifact port detected port=8080 detected=1 expected=1
+2026-07-09T02:49:31.180Z all artifact ports detected
+2026-07-09T02:49:31.181Z artifact processes running, waiting for signal or process exit
+2026-07-09T02:49:31.182Z {"level":30,"time":1783565371181,"pid":18,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-09T02:49:31.445Z {"level":30,"time":1783565371444,"pid":18,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":22,"msg":"request completed"}
+2026-07-09T03:11:57.747Z received signal, shutting down artifact processes signal=terminated
+2026-07-09T03:11:57.747Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-09T03:11:57.751Z all artifact processes stopped
+2026-07-09T03:11:57.751Z main done, exiting
+2026-07-09T03:11:57.751Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-09T03:12:13.913Z artifact mode enabled runnable=1 static=1
+2026-07-09T03:12:13.913Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-09T03:12:13.913Z starting up user application
+2026-07-09T03:12:13.913Z starting artifact processes for monorepo deployment
+2026-07-09T03:12:13.913Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-09T03:12:13.913Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-09T03:12:13.914Z waiting for runnable artifact ports ports=[8080]
+2026-07-09T03:12:13.914Z baseline ports snapshot before artifact start ports=[1105 1104]
+2026-07-09T03:12:13.919Z artifact process started artifact=artifacts/api-server pid=20
+2026-07-09T03:12:13.919Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T03:12:13.940Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T03:12:13.946Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T03:12:13.949Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T03:12:13.995Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T03:12:14.128Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T03:12:14.269Z artifact port detected port=8080 detected=1 expected=1
+2026-07-09T03:12:14.269Z all artifact ports detected
+2026-07-09T03:12:14.270Z artifact processes running, waiting for signal or process exit
+2026-07-09T03:12:14.271Z {"level":30,"time":1783566734270,"pid":20,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-09T03:12:14.646Z {"level":30,"time":1783566734645,"pid":20,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":29,"msg":"request completed"}
+2026-07-09T04:22:27.772Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-09T04:26:49.785Z artifact mode enabled static=1 runnable=1
+2026-07-09T04:26:49.785Z starting artifact processes for monorepo deployment
+2026-07-09T04:26:49.785Z starting up user application
+2026-07-09T04:26:49.786Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-09T04:26:49.786Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-09T04:26:49.786Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-09T04:26:49.787Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:26:49.787Z baseline ports snapshot before artifact start ports=[1105 1106 1104]
+2026-07-09T04:26:49.788Z starting artifact processes count=1
+2026-07-09T04:26:49.791Z artifact process started artifact=artifacts/api-server pid=18
+2026-07-09T04:26:49.796Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:26:49.813Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:26:49.834Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:26:49.910Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:26:49.998Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:26:50.154Z all artifact ports detected
+2026-07-09T04:26:50.154Z artifact port detected detected=1 expected=1 port=8080
+2026-07-09T04:26:50.154Z artifact processes running, waiting for signal or process exit
+2026-07-09T04:26:50.156Z {"level":30,"time":1783571210155,"pid":18,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-09T04:26:50.306Z {"level":30,"time":1783571210305,"pid":18,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":9,"msg":"request completed"}
+2026-07-09T04:41:57.776Z received signal, shutting down artifact processes signal=terminated
+2026-07-09T04:41:57.776Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-09T04:41:57.780Z all artifact processes stopped
+2026-07-09T04:41:57.780Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-09T04:41:57.780Z main done, exiting
+2026-07-09T04:47:20.104Z artifact mode enabled static=1 runnable=1
+2026-07-09T04:47:20.104Z starting up user application
+2026-07-09T04:47:20.105Z starting artifact processes for monorepo deployment
+2026-07-09T04:47:20.105Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-09T04:47:20.105Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-09T04:47:20.105Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-09T04:47:20.105Z waiting for runnable artifact ports ports=[8080]
+2026-07-09T04:47:20.107Z baseline ports snapshot before artifact start ports=[1105 1106 1104]
+2026-07-09T04:47:20.107Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:47:20.108Z starting artifact processes count=1
+2026-07-09T04:47:20.109Z starting artifact process artifact=artifacts/api-server args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080
+2026-07-09T04:47:20.111Z artifact process started artifact=artifacts/api-server pid=20
+2026-07-09T04:47:20.119Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:47:20.183Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:47:20.186Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T04:47:20.380Z artifact port detected expected=1 port=8080 detected=1
+2026-07-09T04:47:20.380Z all artifact ports detected
+2026-07-09T04:47:20.381Z artifact processes running, waiting for signal or process exit
+2026-07-09T04:47:20.382Z {"level":30,"time":1783572440381,"pid":20,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-09T04:47:20.485Z {"level":30,"time":1783572440484,"pid":20,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":34,"msg":"request completed"}
+2026-07-09T08:44:59.784Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-09T08:44:59.784Z received signal, shutting down artifact processes signal=terminated
+2026-07-09T08:44:59.789Z main done, exiting
+2026-07-09T08:44:59.789Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-09T08:44:59.789Z all artifact processes stopped
+2026-07-09T09:57:54.928Z starting up user application
+2026-07-09T09:57:54.928Z artifact mode enabled runnable=1 static=1
+2026-07-09T09:57:54.929Z starting artifact processes for monorepo deployment
+2026-07-09T09:57:54.929Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-09T09:57:54.929Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-09T09:57:54.929Z waiting for runnable artifact ports ports=[8080]
+2026-07-09T09:57:54.929Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-09T09:57:54.932Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T09:57:54.934Z baseline ports snapshot before artifact start ports=[1104]
+2026-07-09T09:57:54.935Z starting artifact processes count=1
+2026-07-09T09:57:54.936Z starting artifact process artifact=artifacts/api-server args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080
+2026-07-09T09:57:54.938Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T09:57:54.940Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T09:57:54.943Z artifact process started artifact=artifacts/api-server pid=20
+2026-07-09T09:57:54.954Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T09:57:55.005Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T09:57:55.007Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T09:57:55.149Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-09T09:57:55.579Z artifact port detected detected=1 expected=1 port=8080
+2026-07-09T09:57:55.579Z all artifact ports detected
+2026-07-09T09:57:55.580Z artifact processes running, waiting for signal or process exit
+2026-07-09T09:57:55.582Z {"level":30,"time":1783591075580,"pid":20,"hostname":"localhost","port":8080,"msg":"Server listening"}
+2026-07-09T09:57:55.802Z {"level":30,"time":1783591075801,"pid":20,"hostname":"localhost","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":24,"msg":"request completed"}
+2026-07-09T16:11:49.839Z received signal, shutting down artifact processes signal=terminated
+2026-07-09T16:11:49.839Z sending SIGTERM to artifact process artifact=artifacts/api-server
+2026-07-09T16:11:49.847Z main done, exiting
+2026-07-09T16:11:49.847Z all artifact processes stopped
+2026-07-09T16:11:49.847Z artifact process exited with error error=signal: terminated artifact=artifacts/api-server
+2026-07-10T03:18:26.280Z starting up user application
+2026-07-10T03:18:26.280Z artifact mode enabled runnable=1 static=1
+2026-07-10T03:18:26.281Z starting artifact processes for monorepo deployment
+2026-07-10T03:18:26.281Z metasidecar: loaded enterprise status from environment is_enterprise=false
+2026-07-10T03:18:26.282Z waiting for runnable artifact ports ports=[8080]
+2026-07-10T03:18:26.282Z registered static handler for artifact path=/ publicDir=artifacts/campus-bites/dist/public
+2026-07-10T03:18:26.282Z forwarding local port 0 to external port 80 (mapped as 1104)
+2026-07-10T03:18:26.283Z baseline ports snapshot before artifact start ports=[1106 1104 1105]
+2026-07-10T03:18:26.284Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:26.285Z starting artifact process artifact=artifacts/api-server args=[node --enable-source-maps artifacts/api-server/dist/index.mjs] port=8080
+2026-07-10T03:18:26.285Z starting artifact processes count=1
+2026-07-10T03:18:26.294Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:26.301Z artifact process started pid=18 artifact=artifacts/api-server
+2026-07-10T03:18:26.310Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:26.317Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:26.390Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:26.467Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:26.667Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:26.757Z healthcheck failed error=healthcheck /api returned status 500
+2026-07-10T03:18:27.053Z artifact processes running, waiting for signal or process exit
+2026-07-10T03:18:27.055Z {"level":30,"time":1783653507054,"pid":18,"hostname":"localhost","port":8080,"msg":"Server listening"}
